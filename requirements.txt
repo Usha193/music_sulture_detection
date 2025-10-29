@@ -1,0 +1,11 @@
+music21
+numpy
+pandas
+ripser
+scikit-learn
+scipy
+persim
+plotly
+dash
+dash-bootstrap-components
+joblib
